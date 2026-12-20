@@ -46,17 +46,6 @@ My work bridges **satellite remote sensing, spatial AI agent architectures, and 
 
 ---
 
-### 🖥️ AutoGIS Studio in Action
-
-<div align="center">
-  <a href="https://plugins.qgis.org/plugins/AutoGIS/">
-    <img src="https://raw.githubusercontent.com/sutharprin098/AutoGIS/main/docs/autogis_screenshot.png" alt="AutoGIS Studio Running Inside QGIS Desktop" width="96%" style="border-radius: 8px; border: 1px solid #E2E8F0;" />
-  </a>
-  <p><sub><b>AutoGIS Studio (Official QGIS Plugin #6782)</b> executing an autonomous multi-step spatial pipeline inside QGIS Desktop — integrating Earth Engine satellite layers, OpenStreetMap infrastructure, and 300 DPI publication cartography.</sub></p>
-</div>
-
----
-
 ### 🛠️ Technical Stack & Tooling
 
 <div align="center">
